@@ -57,4 +57,4 @@
 - [ ] End-to-end validation and report.
 
 ### Current phase commits
-- TBD | 2026-12-10 | Setup: initialize Assignment 4 references and design guidance
+- 742a7f7 | 2026-12-10 | Setup: initialize Assignment 4 references and design guidance
