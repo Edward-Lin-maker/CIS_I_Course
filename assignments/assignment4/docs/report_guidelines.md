@@ -3,6 +3,8 @@
 ## Source boundaries
 The A4 handout (`2026_assignment_4.pdf`, November 21, 2026) gives the task, control-loop sketches, output requirements and AI/formulation expectations. The course README and supplied modules document implementation conventions and grading checks. The user's additional emphasis is design rationale, workflow diagrams and pseudocode; the three photographs illustrate useful presentation styles. Do not claim the handout prescribes their exact layout or three separate diagrams.
 
+Historical implementation/validation lessons are summarized in `course_reference.md` Section 7. Consult full A3 files only for a specific unresolved detail; historical thresholds, APIs and results are not A4 instructions.
+
 ## Design first, with explicit reasons
 - Approach: explain the straight tip path, fixed-axis orientation path, common motion fraction, start/end rest, and how joint travel/velocity/acceleration constrain timing. Define the period's target and the units used by the optimizer.
 - Cooperative control: explain how wrist wrench is resolved, how the force produces desired tip displacement, and how the position-dependent kappa functions are selected and combined. Explain centering and orientation preferences and their interaction with hard constraints.

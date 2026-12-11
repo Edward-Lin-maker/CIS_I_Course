@@ -7,7 +7,7 @@
 - 权威题目：`docs/2026_assignment_4.pdf`。接口、实现行为与评分检查分别查本地 README、src、notebook、tests。两者有差异要列来源，不能混写或擅自修正题目。
 - 目标：自主协调 approach，随后 cooperative admittance control；遵守关节行程/速度/加速度、结构避碰与邻近速度限制，停在 D 结构前 0.2 mm 内且静止；输出位姿及结构距离时间轨迹。
 - 先理论后设计实现；本次 setup 不实现控制器、不生成结果、不预先承诺达标。
-- 历史经验参考 `../assignment3/docs/course_reference.md`；只迁移相关数学/写作经验，不继承 A3 TRE、ICP、采样、服务器或 runtime 要求。
+- 先读本作业 `docs/course_reference.md` 第 7 节的 A3 蒸馏；摘要不足且当前问题确需时，才按第 7.8 节查 A3 对应文件。不自动通读 A3 或加载其 AGENTS，不继承 A3 TRE、ICP、采样、服务器、参数或 runtime 要求。
 
 ## 2. 表达与第一性原理
 - 回答中文；除本规则外，文件、报告、日志、代码和注释英文。先结论后必要推导。
@@ -58,3 +58,4 @@
 
 ### Current phase commits
 - 742a7f7 | 2026-12-10 | Setup: initialize Assignment 4 references and design guidance
+- TBD | 2026-12-10 | docs: distill Assignment 3 lessons for Assignment 4
